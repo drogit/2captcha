@@ -43,6 +43,9 @@ Examples of API requests for different captcha types are available on the [C# ca
     - [DataDome](#datadome)
     - [atbCAPTCHA](#atbcaptcha)
     - [Tencent](#tencent)
+    - [Prosopo](#prosopo)
+    - [Captchafox](#captchafox)
+    - [Temu](#temu)
   - [Other methods](#other-methods)
     - [send / getResult](#send--getresult)
     - [balance](#balance)
@@ -486,6 +489,49 @@ Use this method to solve Tencent captcha. Returns a token to bypass the captcha.
 Tencent tencent = new Tencent();
 tencent.SetAppId("190014885");
 tencent.SetPageUrl("https://www.example.com/");
+```
+
+### Prosopo
+
+<sup>[API method description.](https://2captcha.com/2captcha-api#prosopo-procaptcha)</sup>
+
+Use this method to solve Prosopo and obtain a token to bypass the protection.
+
+
+```csharp
+Prosopo captcha = new Prosopo();
+
+captcha.SetSiteKey("5EZVvsHMrKCFKp5NYNoTyDjTjetoVo1Z4UNNbTwJf1GfN6Xm");
+captcha.SetUrl("https://www.twickets.live/");
+```
+
+### Captchafox
+
+<sup>[API method description.](https://2captcha.com/2captcha-api#captchafox)</sup>
+
+Use this method to solve Captchafox and obtain a token to bypass the protection.
+
+
+```csharp
+Captchafox captcha = new Captchafox();
+captcha.SetSiteKey("sk_ILKWNruBBVKDOM7dZs59KHnDLEWiH");
+captcha.SetUrl("https://mysite.com/page/with/captchafox");
+captcha.SetUserAgent("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36");
+captcha.SetProxy("HTTPS", "login:password@IP_address:PORT");
+```
+
+### Temu
+
+<sup>[API method description.](https://2captcha.com/2captcha-api#temucaptcha)</sup>
+
+This method can be used to solve Temu. Returns a coordinates.
+
+```csharp
+Temu captcha = new Temu();
+captcha.SetBody(bodyStr);
+captcha.SetPart1(part1Str);
+captcha.SetPart2(part2Str);
+captcha.SetPart3(part3Str);
 ```
 
 
